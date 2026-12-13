@@ -1,0 +1,7 @@
+beautifulsoup4
+fake-useragent
+numpy
+openpyxl
+pandas
+requests
+scrapy

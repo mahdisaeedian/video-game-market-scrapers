@@ -1,0 +1,5 @@
+Number,Game Title,Actual Title,Online,Multiplayer,Reference,Explanation,Wikipedia,SelfRule
+14.0,Chessmaster 5000,chessmaster-5000,1,0,wiki,No relevant keywords detected in columns ['Genre']; Wikipedia: https://en.wikipedia.org/wiki/Chessmaster%205000,SPON,NORESULT
+11.0,The Fidelity Chessmaster 2100,the-fidelity-chessmaster-2100,0,1,selfrule,Multiplayer: Detected 'split-screen' in ['Multiplayer Options'],NORESULT,MPOF
+99.0,Big Red Racing,big-red-racing,0,1,selfrule,Multiplayer: Detected 'split-screen' in ['Multiplayer Options'],NORESULT,MPOF
+101.0,Armor Alley,armor-alley,0,1,wiki,"No relevant keywords detected in columns ['Genre', 'Multiplayer Options', 'Number of Offline Players', 'Number of Online Players', 'Perspective', 'Visual', 'Gam",MPOF,NORESULT
