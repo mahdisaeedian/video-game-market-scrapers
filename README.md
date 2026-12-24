@@ -1,5 +1,7 @@
 # Video game market scrapers
 
+**Author:** [Mahdi Saeedian](https://github.com/mahdisaeedian)
+
 Scrapers used to build a large dataset of console games and the console market: game details from MobyGames and Metacritic, game and hardware sales from VGChartz, price histories from PriceCharting, a release-date checker, and a labeller that marks games as online or multiplayer.
 
 Each folder covers one source. The scripts run in batches, save as they go and use random delays and rotating user agents, so a long run can be stopped and restarted.
